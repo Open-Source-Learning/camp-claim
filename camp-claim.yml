@@ -1,0 +1,10 @@
+# Organisation claim manifest for camp-registry (camp-docs AUTHORS.md,
+# "Claiming as an organization"). The registry's sweep claims every listed
+# plugin whose source repository lives under Open-Source-Learning and
+# re-applies edits here daily.
+maintainers:
+- github: andrewhancox
+  name: Andrew Hancox
+# Private vulnerability reporting on this repository.
+security-contact: https://github.com/Open-Source-Learning/camp-claim/security/advisories/new
+labels: [commercial-support-available]
